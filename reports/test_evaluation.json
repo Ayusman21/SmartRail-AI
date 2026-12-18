@@ -1,0 +1,84 @@
+{
+  "dataset": "khushikyad001/public-transport-delays-with-weather-and-events",
+  "train_rows": 1600,
+  "test_rows": 400,
+  "selected_model": "XGBoost",
+  "validation_comparison": [
+    {
+      "model": "Dummy (Most Frequent)",
+      "accuracy": 0.75,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571428571428571,
+      "roc_auc": 0.5
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.734375,
+      "precision": 0.7491961414790996,
+      "recall": 0.9708333333333333,
+      "f1": 0.8457350272232305,
+      "roc_auc": 0.475625
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.71875,
+      "precision": 0.7483443708609272,
+      "recall": 0.9416666666666667,
+      "f1": 0.8339483394833949,
+      "roc_auc": 0.4398958333333333
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.75,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571428571428571,
+      "roc_auc": 0.4209375
+    }
+  ],
+  "holdout_test_metrics": {
+    "accuracy": 0.74,
+    "precision": 0.7474747474747475,
+    "recall": 0.9866666666666667,
+    "f1": 0.8505747126436781,
+    "roc_auc": 0.4377666666666667
+  },
+  "confusion_matrix": [
+    [
+      0,
+      100
+    ],
+    [
+      4,
+      296
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 100.0
+    },
+    "1": {
+      "precision": 0.7474747474747475,
+      "recall": 0.9866666666666667,
+      "f1-score": 0.8505747126436781,
+      "support": 300.0
+    },
+    "accuracy": 0.74,
+    "macro avg": {
+      "precision": 0.37373737373737376,
+      "recall": 0.49333333333333335,
+      "f1-score": 0.42528735632183906,
+      "support": 400.0
+    },
+    "weighted avg": {
+      "precision": 0.5606060606060607,
+      "recall": 0.74,
+      "f1-score": 0.6379310344827586,
+      "support": 400.0
+    }
+  }
+}
